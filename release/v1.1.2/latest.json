@@ -1,0 +1,15 @@
+{
+    "version":  "1.1.2",
+    "notes":  "Multi-restaurant account switching, Windows native TLS + IPv4 fallback, and offline menu DB revalidation.",
+    "pub_date":  "2026-12-13T09:52:10.803Z",
+    "platforms":  {
+                      "windows-x86_64-nsis":  {
+                                                  "url":  "https://github.com/zenyxlabs/DineFlow-app-release/releases/download/v1.1.2/DineFlow_1.1.2_x64-setup.exe",
+                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMTgwK3VKbzFYbTVtbmkrY3FxMnNvbGdQUFZYaFZvRjlmOC85ZVp3M1VJMUg5WUpTcWpNZWpacjdjc2QzQ21ZcVNQODljZlFCVmFLYlo3Qkd1dlBqaGFXZmJqOWY3eWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU1NTI5CWZpbGU6RGluZUZsb3dfMS4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4yCnFQNHlEV2dEYVVaZXVjSVFzNGVNakhWVEYrUG14dGtUUmN2ZmZVdGNIMjlVZXNBcUdSdG0wMWV5bVBycmRmWWlUc2RNKzl2cjZQSGFKTlFpQ1Q2L0R3PT0K"
+                                              },
+                      "windows-x86_64":  {
+                                             "url":  "https://github.com/zenyxlabs/DineFlow-app-release/releases/download/v1.1.2/DineFlow_1.1.2_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMTgwK3VKbzFYbTVtbmkrY3FxMnNvbGdQUFZYaFZvRjlmOC85ZVp3M1VJMUg5WUpTcWpNZWpacjdjc2QzQ21ZcVNQODljZlFCVmFLYlo3Qkd1dlBqaGFXZmJqOWY3eWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU1NTI5CWZpbGU6RGluZUZsb3dfMS4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4yCnFQNHlEV2dEYVVaZXVjSVFzNGVNakhWVEYrUG14dGtUUmN2ZmZVdGNIMjlVZXNBcUdSdG0wMWV5bVBycmRmWWlUc2RNKzl2cjZQSGFKTlFpQ1Q2L0R3PT0K"
+                                         }
+                  }
+}
