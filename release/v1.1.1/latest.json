@@ -4,11 +4,11 @@
     "pub_date":  "2026-12-13T02:24:55.771Z",
     "platforms":  {
                       "windows-x86_64-nsis":  {
-                                                  "url":  "https://github.com/zenyxlabs/DineFlow-tauri/releases/download/v1.1.1/DineFlow_1.1.1_x64-setup.exe",
+                                                  "url":  "https://github.com/zenyxlabs/DineFlow-app-release/releases/download/v1.1.1/DineFlow_1.1.1_x64-setup.exe",
                                                   "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMTgwK3VKbzFYbXd1T01uSDlrektZaDFFWVloRzR3SzR5eHhxbmhHbHFKR2ZoZWcxU3IwaHVtZFJScEpma09JaVo5Vmx6N2l4b0xwRG43emFMT2NBSkNsMlZ4cFpoQ1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI4Njk0CWZpbGU6RGluZUZsb3dfMS4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4xClJrTVNkOU1OR0Fwc2I1dEl3SE1nUXNzYURpT0NmTW9wdDRYdVp4OXZHV29hWHFXSHpZRSsrMUVWQUh1M1Y1ZGNmZG00cHdzT1Rucms0YnV2bWpvZUFBPT0K"
                                               },
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/zenyxlabs/DineFlow-tauri/releases/download/v1.1.1/DineFlow_1.1.1_x64-setup.exe",
+                                             "url":  "https://github.com/zenyxlabs/DineFlow-app-release/releases/download/v1.1.1/DineFlow_1.1.1_x64-setup.exe",
                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMTgwK3VKbzFYbXd1T01uSDlrektZaDFFWVloRzR3SzR5eHhxbmhHbHFKR2ZoZWcxU3IwaHVtZFJScEpma09JaVo5Vmx6N2l4b0xwRG43emFMT2NBSkNsMlZ4cFpoQ1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI4Njk0CWZpbGU6RGluZUZsb3dfMS4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4xClJrTVNkOU1OR0Fwc2I1dEl3SE1nUXNzYURpT0NmTW9wdDRYdVp4OXZHV29hWHFXSHpZRSsrMUVWQUh1M1Y1ZGNmZG00cHdzT1Rucms0YnV2bWpvZUFBPT0K"
                                          }
                   }
