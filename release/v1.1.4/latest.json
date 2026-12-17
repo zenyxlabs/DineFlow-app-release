@@ -1,0 +1,15 @@
+{
+    "version":  "1.1.4",
+    "notes":  "Migrated API base URL to https://dineflow.edunexs.com and added GitHub updater fallback.",
+    "pub_date":  "2026-12-17T16:18:44.495Z",
+    "platforms":  {
+                      "windows-x86_64-nsis":  {
+                                                  "url":  "https://github.com/zenyxlabs/DineFlow-app-release/releases/download/v1.1.4/DineFlow_1.1.4_x64-setup.exe",
+                                                  "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMTgwK3VKbzFYbTV4dkkyM3BmdFlTb2haemdZQThQVldSS0oyTU1Tb0xMUE13bGhGb2RVWUY0MjFzcHpuTjZ0ZEoveGo3WE8yaDJWa3BucG1USnlLYnJ2azJKY2dDYkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI0MzIzCWZpbGU6RGluZUZsb3dfMS4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS40Ck9iOW5rRkZaeWZJWlVucDZVNVM1dlJoMnRBYU9KdnFWZlc0c2tlSU5KaGFoaUFzaXNFbmYwelc4ZkFuWkI1VE9VbVBsM01sazQ0YkZNUjllTXYzZERBPT0K"
+                                              },
+                      "windows-x86_64":  {
+                                             "url":  "https://github.com/zenyxlabs/DineFlow-app-release/releases/download/v1.1.4/DineFlow_1.1.4_x64-setup.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMTgwK3VKbzFYbTV4dkkyM3BmdFlTb2haemdZQThQVldSS0oyTU1Tb0xMUE13bGhGb2RVWUY0MjFzcHpuTjZ0ZEoveGo3WE8yaDJWa3BucG1USnlLYnJ2azJKY2dDYkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI0MzIzCWZpbGU6RGluZUZsb3dfMS4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS40Ck9iOW5rRkZaeWZJWlVucDZVNVM1dlJoMnRBYU9KdnFWZlc0c2tlSU5KaGFoaUFzaXNFbmYwelc4ZkFuWkI1VE9VbVBsM01sazQ0YkZNUjllTXYzZERBPT0K"
+                                         }
+                  }
+}
